@@ -51,7 +51,7 @@ jobs:
       - name: Publish to Visual Studio Marketplace
         env:
           VSCE_PAT: ${{ secrets.VSCE_PAT }}
-        run: vsce publish --pat $VSCE_PAT
+        run: vsce publish --oidc
 
       - name: Create Draft Release
         uses: ncipollo/release-action@v1.21.0
